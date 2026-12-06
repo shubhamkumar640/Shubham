@@ -1,0 +1,6 @@
+{
+  "name": "Cadence — AI Study Planner & Homework Tutor",
+  "description": "Exam-aware AI study schedule optimizer and step-by-step homework tutor for students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
